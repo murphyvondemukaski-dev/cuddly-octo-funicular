@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Institución Educativa Secundaria</title>
+    <meta name="description" content="Sitio oficial de la institución educativa de nivel secundaria: oferta académica, calendario, noticias, galería y contacto.">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+    <header class="site-header" role="banner">
+      <nav class="navbar" role="navigation" aria-label="Navegación principal">
+        <div class="nav-inner">
+          <a class="brand" href="#inicio" aria-label="Ir al inicio">Secundaria XYZ</a>
+
+          <button class="nav-toggle" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" id="btn-menu">
+            <span aria-hidden="true">☰</span>
+          </button>
+
+          <ul class="nav-links" id="menu-principal" role="menubar">
+            <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+            <li role="none"><a role="menuitem" href="#oferta">Oferta Académica</a></li>
+            <li role="none"><a role="menuitem" href="#calendario">Calendario</a></li>
+            <li role="none"><a role="menuitem" href="#noticias">Noticias</a></li>
+            <li role="none"><a role="menuitem" href="#galeria">Galería</a></li>
+            <li role="none"><a role="menuitem" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido-principal" tabindex="-1">
+      <section id="inicio" class="section hero" aria-labelledby="titulo-inicio">
+        <div class="container">
+          <h1 id="titulo-inicio">Bienvenidos a la Secundaria XYZ</h1>
+          <p>Formando estudiantes con valores, pensamiento crítico y habilidades para el futuro.</p>
+          <a class="btn cta" href="#oferta">Conoce nuestra oferta</a>
+        </div>
+      </section>
+
+      <section id="oferta" class="section" aria-labelledby="titulo-oferta">
+        <div class="container">
+          <h2 id="titulo-oferta">Oferta Académica</h2>
+          <div class="grid-3">
+            <article class="card" aria-labelledby="oferta-ciencias-titulo">
+              <h3 id="oferta-ciencias-titulo">Ciencias</h3>
+              <p>Programas de Física, Química y Biología con laboratorios equipados.</p>
+            </article>
+            <article class="card" aria-labelledby="oferta-humanidades-titulo">
+              <h3 id="oferta-humanidades-titulo">Humanidades</h3>
+              <p>Lengua, Historia y Filosofía con enfoque en comprensión lectora y debate.</p>
+            </article>
+            <article class="card" aria-labelledby="oferta-tecnologia-titulo">
+              <h3 id="oferta-tecnologia-titulo">Tecnología</h3>
+              <p>Robótica, programación y pensamiento computacional de manera práctica.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="calendario" class="section" aria-labelledby="titulo-calendario">
+        <div class="container">
+          <h2 id="titulo-calendario">Calendario</h2>
+          <div class="calendar" role="grid" aria-label="Calendario académico">
+            <div class="calendar-header" role="row">
+              <div role="columnheader">Lun</div>
+              <div role="columnheader">Mar</div>
+              <div role="columnheader">Mié</div>
+              <div role="columnheader">Jue</div>
+              <div role="columnheader">Vie</div>
+              <div role="columnheader">Sáb</div>
+              <div role="columnheader">Dom</div>
+            </div>
+            <div class="calendar-body">
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 1">1</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 2">2</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 3">3</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 4">4</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 5">5</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 6">6</div>
+              <div class="day" role="gridcell" aria-selected="false" aria-label="Día 7">7</div>
+              <!-- Más días se generarán dinámicamente en el futuro -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="noticias" class="section" aria-labelledby="titulo-noticias">
+        <div class="container">
+          <h2 id="titulo-noticias">Noticias</h2>
+          <div class="news-grid">
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/nota1/640/360" alt="Estudiantes en laboratorio realizando un experimento" loading="lazy">
+              <div class="news-content">
+                <h3>Nuevo laboratorio de ciencias</h3>
+                <p>Inauguramos un espacio moderno para prácticas científicas.</p>
+                <a class="btn" href="#" aria-label="Leer más sobre laboratorio de ciencias">Leer más</a>
+              </div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/nota2/640/360" alt="Equipo deportivo de la escuela posando con medallas" loading="lazy">
+              <div class="news-content">
+                <h3>Campeones regionales</h3>
+                <p>Nuestro equipo obtuvo el primer lugar en el torneo regional.</p>
+                <a class="btn" href="#" aria-label="Leer más sobre campeonato regional">Leer más</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeria" class="section" aria-labelledby="titulo-galeria">
+        <div class="container">
+          <h2 id="titulo-galeria">Galería</h2>
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img src="https://picsum.photos/seed/gal1/600/400" alt="Vista del patio principal de la escuela" loading="lazy">
+              <figcaption>Patio principal</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="https://picsum.photos/seed/gal2/600/400" alt="Biblioteca con estanterías y mesas de estudio" loading="lazy">
+              <figcaption>Biblioteca</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="https://picsum.photos/seed/gal3/600/400" alt="Aula con estudiantes participando en clase" loading="lazy">
+              <figcaption>Aula en clase</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section" aria-labelledby="titulo-contacto">
+        <div class="container">
+          <h2 id="titulo-contacto">Contacto</h2>
+          <div class="contact-grid">
+            <form class="contact-form" aria-describedby="nota-formulario">
+              <div class="form-row">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-row">
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-row">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+              </div>
+              <button class="btn" type="submit">Enviar</button>
+              <p id="nota-formulario">Responderemos a la brevedad. Los campos marcados son obligatorios.</p>
+            </form>
+            <aside class="contact-info" aria-label="Información de contacto">
+              <ul class="quick-links">
+                <li><a href="#calendario">Calendario académico</a></li>
+                <li><a href="#oferta">Planes de estudio</a></li>
+                <li><a href="#noticias">Últimas noticias</a></li>
+              </ul>
+              <address>
+                Av. Educación 123, Ciudad
+                <br>
+                Tel: <a href="tel:+5215555555555">+52 1 55 5555 5555</a>
+                <br>
+                Email: <a href="mailto:info@secundariaxyz.edu">info@secundariaxyz.edu</a>
+              </address>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <strong>Secundaria XYZ</strong>
+          <p>Excelencia académica y formación integral.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Enlaces rápidos">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#oferta">Oferta Académica</a></li>
+            <li><a href="#calendario">Calendario</a></li>
+            <li><a href="#noticias">Noticias</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer-copy">
+          <small>&copy; <span id="anio-actual"></span> Secundaria XYZ. Todos los derechos reservados.</small>
+        </div>
+      </div>
+    </footer>
+  </body>
+  </html>
+
+
+
+
